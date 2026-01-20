@@ -1,0 +1,15 @@
+{
+  "name": "mcp-js-server",
+  "version": "1.0.0",
+  "description": "MCP server for executing JavaScript in browser",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "cli": "node cli.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0",
+    "uuid": "^9.0.0"
+  }
+}
